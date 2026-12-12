@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://games-boop-hue.github.io/playzone-games/sitemap.xml
